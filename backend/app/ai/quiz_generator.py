@@ -11,7 +11,7 @@ class QuizGenerator:
         question_count: int = 5,
         difficulty: str = "medium",
     ) -> List[Dict[str, Any]]:
-        """Generate multiple choice questions from study notes or document chunks."""
+        """Generate multiple choice questions from study notes or uploaded document chunks."""
         prompt = f"""
 You are an expert university examiner. Generate {question_count} high-quality multiple choice assessment questions based strictly on the provided content and topic.
 
