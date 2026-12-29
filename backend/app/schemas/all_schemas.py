@@ -143,4 +143,4 @@ class ExplainQuestionRequest(BaseModel):
 class MockInterviewRequest(BaseModel):
     company_name: str
     job_role: str
-    focus_area: str = "Mixed (Technical & Behavioral)"
+    focus_area: str = "Mixed (Technical and Behavioral)"
