@@ -85,7 +85,7 @@ VALUES
     ('c0000000-0000-0000-0000-000000000001', 'e0000000-0000-0000-0000-000000000009', 4)
 ON CONFLICT (student_id, skill_id) DO NOTHING;
 
--- 9. COMPANIES
+-- 9. COMPANIES NAME
 INSERT INTO public.companies (id, institution_id, name, logo_url, website, industry, description, tier)
 VALUES
     ('f0000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 'Google Cloud', 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg', 'https://careers.google.com', 'Information Technology', 'Global technology leader in search, cloud infrastructure, AI, and developer platforms.', 'super_dream'),
